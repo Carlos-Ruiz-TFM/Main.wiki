@@ -1,5 +1,3 @@
-Welcome to the Main wiki!
-
 **Feb 23 2026**
 
 Launched Telegram Image Collector service 24/7 to recollect the crowdsourcing dataset. Told some friends to contribute in order to appear on the acknowledgment section of the TFM paper.
