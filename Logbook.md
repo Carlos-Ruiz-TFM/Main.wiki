@@ -4,4 +4,4 @@ Launched Telegram Image Collector service 24/7 to recollect the crowdsourcing da
 
 **Feb 25 2026**
 
-Computed the non-redundant frames of the car perspective videos recorded during my TFG using the corresponding script from [the Utilities repository](https://github.com/Carlos-Ruiz-TFM/Utilities/). Saved on MEGA.
+Computed the non-redundant frames of the car perspective videos recorded during my TFG using the corresponding script from [the Utilities repository](https://github.com/Carlos-Ruiz-TFM/Utilities/). Saved on MEGA. Sent to the Telegram bot.
