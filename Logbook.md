@@ -8,4 +8,4 @@ Computed the non-redundant frames of the car perspective videos recorded during 
 
 **Feb 26 2026**
 
-Recorded new video and computed non-redundant frames. Saved on MEGA. Sent to the Telegram bot.
+Recorded new video and computed non-redundant frames using the corresponding script from [the Utilities repository](https://github.com/Carlos-Ruiz-TFM/Utilities/). Saved on MEGA. Sent to the Telegram bot.
