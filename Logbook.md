@@ -14,6 +14,6 @@ Recorded new video and computed non-redundant frames using the corresponding scr
 
 Taken lots of images with Jonathan Pardo around the city center. Computed non-redundant frames using the corresponding script from [the Utilities repository](https://github.com/Carlos-Ruiz-TFM/Utilities/). Sent to the Telegram bot.
 
-### First Dataset
+## First Dataset
 
-With 1154 images, the initial dataset is saved!
+With 1154 images, the initial dataset is created
