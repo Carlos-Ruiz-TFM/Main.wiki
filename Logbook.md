@@ -1,6 +1,6 @@
 **Feb 23 2026**
 
-Launched Telegram Image Collector service 24/7 to recollect the crowdsourcing dataset. Told some friends to contribute in order to appear on the acknowledgments section of the TFM paper.
+Launched Telegram Image Collector service running 24/7 on a RP3B to recollect the crowdsourcing dataset. Told some friends to contribute in order to appear on the acknowledgments section of the TFM paper.
 
 **Feb 25 2026**
 
@@ -12,7 +12,7 @@ Recorded new video and computed non-redundant frames using the corresponding scr
 
 **March 01 2026**
 
-Recorded new videos from inside a public bus. Taken lots of images with Jonathan Pardo. Computed non-redundant frames using the corresponding script from [the Utilities repository](https://github.com/Carlos-Ruiz-TFM/Utilities/). Sent to the Telegram bot.
+Recorded new videos from inside a public bus. Taken lots of images with Jonathan Pardo around the city center. Computed non-redundant frames using the corresponding script from [the Utilities repository](https://github.com/Carlos-Ruiz-TFM/Utilities/). Sent to the Telegram bot.
 
 ### First Dataset
 
