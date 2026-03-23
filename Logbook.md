@@ -12,7 +12,7 @@ Recorded new video and computed non-redundant frames using the corresponding scr
 
 **March 01 2026**
 
-Recorded new videos from inside a public bus. Taken lots of images with Jonathan Pardo around the city center. Computed non-redundant frames using the corresponding script from [the Utilities repository](https://github.com/Carlos-Ruiz-TFM/Utilities/). Sent to the Telegram bot.
+Taken lots of images with Jonathan Pardo around the city center. Computed non-redundant frames using the corresponding script from [the Utilities repository](https://github.com/Carlos-Ruiz-TFM/Utilities/). Sent to the Telegram bot.
 
 ### First Dataset
 
