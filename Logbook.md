@@ -14,6 +14,6 @@ Recorded new video and computed non-redundant frames using the corresponding scr
 
 Recorded new videos from inside a public bus. Taken lots of images with Jonathan Pardo. Computed non-redundant frames using the corresponding script from [the Utilities repository](https://github.com/Carlos-Ruiz-TFM/Utilities/). Sent to the Telegram bot.
 
-**March 23 2026**
+**March 23 2026**. First Dataset.
 
 With 1154 images, the initial dataset is saved!
