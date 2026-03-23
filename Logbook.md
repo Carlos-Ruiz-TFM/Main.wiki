@@ -9,3 +9,11 @@ Computed the non-redundant frames of the car perspective videos recorded during 
 **Feb 26 2026**
 
 Recorded new video and computed non-redundant frames using the corresponding script from [the Utilities repository](https://github.com/Carlos-Ruiz-TFM/Utilities/). Saved on MEGA. Sent to the Telegram bot.
+
+**March 01 2026**
+
+Recorded new videos from inside a public bus. Taken lots of images with Jonathan Pardo. Computed non-redundant frames using the corresponding script from [the Utilities repository](https://github.com/Carlos-Ruiz-TFM/Utilities/). Sent to the Telegram bot.
+
+**March 23 2026**
+
+With 1154 images, the initial dataset is saved!
