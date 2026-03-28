@@ -17,3 +17,8 @@ Taken lots of images with Jonathan Pardo around the city center. Computed non-re
 ## First Dataset
 
 With 1154 images, the initial dataset is created
+
+**March 28 2026**
+
+Yesterday I started testing google/gemma-3-27b as a sam3 agent in order to segment the sidewalks (including sewers, the entire walkable area where people should walk on). I discovered that after 100 different prompt tries, the dense Google model was able to determine that SAM3 was not able to segment correctly the pavement while other more modern models (Qwen3.5 35B A3B, Qwen3.5 122B a 10B) rapidly accepted SAM segmentation despite was not correctly performing the segmentation. This first undesired encounter has been saved to MEGA in order to include it on my thesis.
+<img width="1725" height="1179" alt="Unknown" src="https://github.com/user-attachments/assets/38ae0640-6241-4143-b7ac-1df12cd8874d" />
