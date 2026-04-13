@@ -12,7 +12,7 @@ Recorded new video and computed non-redundant frames using the corresponding scr
 
 **March 01 2026**
 
-Taken lots of images with Jonathan Pardo around the city center. Computed non-redundant frames using the corresponding script from [the Utilities repository](https://github.com/Carlos-Ruiz-TFM/Utilities/). Sent to the Telegram bot. With the 1154 captured images, the initial dataset is created. 
+Taken lots of images with Jonathan Pardo around the city center. Computed non-redundant frames using the corresponding script from [the Utilities repository](https://github.com/Carlos-Ruiz-TFM/Utilities/). Sent to the Telegram bot. With the 1154 captured images, the initial dataset is created: **initial_dataset**. 
 
 **March 28 2026**
 
