@@ -26,3 +26,15 @@ I created the mapillary scrapper repository for obtaining more diverse manually 
 **April 13 2026**
 
 Created new Utilities scripts: **Ultralytics SAM3 Concept Experiments** and **Ultralytics SAM3 Predictor** for predicting and experimenting with concept prompts. Next steps rely on selecting the best concept prompts, fine tuning SAM using hard negative mining (and using those images as test set) and generating the dataset using the mapillary + telegram collected images. My idea is to FT SAM with at least 10 hard negative instances per class.
+
+POSITIVE:
+
+Rider: 
+Carlos_Ruiz_20260224_134447_366488_photo_AgACAgQAAxkBAAIBHmmdnT21-duBoweAqHLSAAEX5KYdOAAC6wxrG_eV8VBcf3JrWBG5EQEAAwIAA3kAAzoE.jpg
+
+Crosswalk:
+Carlos_Ruiz_20260224_134448_255581_photo_AgACAgQAAxkBAAIBIGmdnT2Jq4Z-rE-V_grRSjTudMtmAALtDGsb95XxUCOq8RTlzTCxAQADAgADeQADOgQ.jpg
+Carlos_Ruiz_20260301_184029_928059_photo_AgACAgQAAxkBAAIGOGmkegpjbSk8TQJbff4yBJBhprjIAAJyDWsbOOohUTXSoaNfdpqQAQADAgADeQADOgQ.jpg
+Carlos_Ruiz_20260301_190722_167882_photo_AgACAgQAAxkBAAIHqWmkgFaC2Cezw-yGdKvEPcPaJe7AAAJCDmsbOOohUVuiskAjOTytAQADAgADeQADOgQ.jpg
+
+NEGATIVE:
