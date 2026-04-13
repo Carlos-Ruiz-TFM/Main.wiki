@@ -22,3 +22,7 @@ Yesterday I started testing google/gemma-3-27b as a sam3 agent in order to segme
 **April 10 2026**
 
 I created the mapillary scrapper repository for obtaining more diverse manually taken images from multiple regions of Spain (currently Madrid, Barcelona and Valencia). The idea is use my manually taken images of Valencia for splitting a test set, ensuring high quality labeling in order to fine-tune SAM and test the final models. 
+
+**April 13 2026**
+
+Created new Utilities scripts: **Ultralytics SAM3 Concept Experiments** and **Ultralytics SAM3 Predictor** for predicting and experimenting with concept prompts. Next steps rely on selecting the best concept prompts, fine tuning SAM using hard negative mining (and using those images as test set) and generating the dataset using the mapillary + telegram collected images.
