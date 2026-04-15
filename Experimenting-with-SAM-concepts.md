@@ -1,0 +1,1 @@
+Once we can experiment with different SAM segment concepts we can try them in order to maximize the labeling quality. Test may involve using COCO, Cityscapes or A2D2 to test different SAM classes labeling, labeling policies should be equal in order to compare them.
